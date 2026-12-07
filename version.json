@@ -10,6 +10,6 @@
     "修复 Android 端驱动加载与证书格式导致的连接失败",
     "报警加载改为异步执行，进入更快"
   ],
-  "apkUrl": "https://gitee.com/zpj100/grafana-app/raw/main/lvwckong-v1.1.0-release.apk",
+  "apkUrl": "https://gitee.com/zpj100/grafana-app/releases/download/v1.1.0/lvwckong-v1.1.0-release.apk",
   "sha256": "381af4d0b2a1d014411e7c5189733ff33e7a7288b8126fa6cb99cd550cbf5548"
 }

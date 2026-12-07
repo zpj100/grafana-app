@@ -20,7 +20,7 @@
 
 - 版本号：**1.1.0**（versionCode 2）
 - 更新日期：2026-12-08
-- 安装包：[lvwckong-v1.1.0-release.apk](https://gitee.com/zpj100/grafana-app/raw/main/lvwckong-v1.1.0-release.apk)
+- 安装包：[lvwckong-v1.1.0-release.apk](https://gitee.com/zpj100/grafana-app/releases/download/v1.1.0/lvwckong-v1.1.0-release.apk)
 - SHA-256：`381af4d0b2a1d014411e7c5189733ff33e7a7288b8126fa6cb99cd550cbf5548`
 
 ## 更新记录
