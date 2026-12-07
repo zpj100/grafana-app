@@ -13,7 +13,7 @@
     "更新页含简介、更新记录、下载进度与校验"
   ],
   "apkUrl": "https://gitee.com/zpj100/grafana-app/raw/main/grafana-app-v1.0.0-release.apk",
-  "sha256": "de7d8119c248138054b0998b075c6bbc55063bd9db92337e0be8012a68a70d3c",
-  "size": 8077072,
+  "sha256": "2502ad405e1570788e14182417863e46b35cb4be8180aa8d1cc4315d7eb002f0",
+  "size": 8085545,
   "minAndroid": "8.0"
 }
