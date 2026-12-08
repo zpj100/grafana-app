@@ -1,19 +1,16 @@
 {
-  "version": "1.5.0",
-  "versionCode": 9,
-  "releaseDate": "2026-12-08",
-  "apkUrl": "https://gitee.com/zpj100/grafana-app/releases/download/v1.5.0/lvwckong-v1.5.0-release.apk",
-  "sha256": "d05bafaa7800de052a2594f127c2983370cb3da981ae50cb4c6b78dd2924f753",
+  "version": "1.5.1",
+  "versionCode": 10,
+  "releaseDate": "2026-12-09",
+  "apkUrl": "https://gitee.com/zpj100/grafana-app/releases/download/v1.5.1/lvwckong-v1.5.1-release.apk",
+  "sha256": "6aa2a8e995cc17eae427e5c8ba18598a68937e03b766ac93cbd1dfc9fe4ce3a0",
   "size": 3330010,
   "minSdk": 26,
   "forceUpdate": false,
   "changelog": [
-    "门户入口按 Grafana 重排：光纤电流、阴极电流、钢棒温度、钢棒压降、卡具压降、槽内温度、两水平、三级预警",
-    "光纤电流页：每槽汇总表 + 阳极测点明细 28 / 阴极测点明细 112 两个 tab（默认收起，切换自动收起）",
-    "新增阴极电流页（CCA 112 点）与钢棒压降 112 点；钢棒温度单位移到槽号后，明细改 8 列",
-    "新增横屏槽曲线页：总览（柱状，复刻 Grafana）/ 曲线（坐标轴 + 112 条可选曲线）/ 历史数据",
-    "曲线支持 1 小时 / 6 小时 / 1 天 / 3 天 / 7 天，点位按钮可单点开关、全选、一键清空",
-    "修复 TotalP28 被判为字段名不合法导致曲线空白；曲线按时间桶降采样（7 天约 700 点），不再丢最新数据",
-    "顶栏新增槽号下拉与浅黄底「返回首页」；服务器仅新增两项只读授权（阴极电流库、换极累计表）"
+    "修复光纤电流曲线 / 历史数据页报「字段名不合法」：白名单不认 A01–B14 单字母列名",
+    "总览柱状图改下平基准：柱底共线、自下而上生长，点位标签不再被隐藏",
+    "阴极电流单位修正为 kA",
+    "光纤电流快速页测点明细改用与阴极电流页相同的点位/数值表格样式"
   ]
 }
