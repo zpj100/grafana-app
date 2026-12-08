@@ -1,9 +1,9 @@
 {
-  "version": "1.4.0",
-  "versionCode": 7,
+  "version": "1.4.1",
+  "versionCode": 8,
   "releaseDate": "2026-12-08",
-  "apkUrl": "https://gitee.com/zpj100/grafana-app/releases/download/v1.4.0/lvwckong-v1.4.0-release.apk",
-  "sha256": "4cac737d96862c50ec7a4cd9e472b785f86aa4c6a72a6943c120a29bf54c7faa",
+  "apkUrl": "https://gitee.com/zpj100/grafana-app/releases/download/v1.4.1/lvwckong-v1.4.1-release.apk",
+  "sha256": "4ee1fb21d742536fabe4a1d5ff9349d1321cacad2255d5408ba8717ead4a615e",
   "size": 3297242,
   "minSdk": 26,
   "forceUpdate": false,
@@ -11,8 +11,9 @@
     "新增登录后门户页：光纤电流、电流、温度、压降、报警五个入口，其余按 Grafana 门户保留占位",
     "新增光纤电流页：28 路阳极测点当前值 + 阳极/A面/B面合计",
     "电流页补齐阴极汇总；各功能首页统一为竖版纯数字表格",
-    "温度/压降改读 Grafana 对应真实表，3643 缺失表如实提示，服务器权限未改动",
+    "温度/压降改读 Grafana 对应真实表，3643 缺表如实提示，服务器权限未改动",
     "报警处理页自动从数据库加载整条详情，反馈默认填入已处理并可修改，提交后回读",
+    "报警列表按时间倒序，刚提交的报警不会消失；门户页可直接返回桌面",
     "登录页新增记住账号密码（AndroidKeyStore AES-256-GCM 加密，明文不落盘）",
     "所有页面增加「首页」按钮，返回键同步回门户；曲线页自动横屏"
   ]
