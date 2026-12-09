@@ -1,16 +1,16 @@
 {
-  "version": "1.5.1",
-  "versionCode": 10,
+  "version": "1.5.2",
+  "versionCode": 11,
   "releaseDate": "2026-12-09",
-  "apkUrl": "https://gitee.com/zpj100/grafana-app/releases/download/v1.5.1/lvwckong-v1.5.1-release.apk",
-  "sha256": "6aa2a8e995cc17eae427e5c8ba18598a68937e03b766ac93cbd1dfc9fe4ce3a0",
+  "apkUrl": "https://gitee.com/zpj100/grafana-app/releases/download/v1.5.2/lvwckong-v1.5.2-release.apk",
+  "sha256": "fe4473f097a0d9da1d073f9a105fbddb97203196aae7a06d1604f1bf72135196",
   "size": 3330010,
   "minSdk": 26,
   "forceUpdate": false,
   "changelog": [
-    "修复光纤电流曲线 / 历史数据页报「字段名不合法」：白名单不认 A01–B14 单字母列名",
-    "总览柱状图改下平基准：柱底共线、自下而上生长，点位标签不再被隐藏",
-    "阴极电流单位修正为 kA",
-    "光纤电流快速页测点明细改用与阴极电流页相同的点位/数值表格样式"
+    "进入槽曲线页默认显示「总览」tab",
+    "总览柱状图：固定色标渐变（下绿 → 中蓝 → 上红，透明度 60%），数据超上限钳为满格，柱底共线且不再溢出",
+    "曲线页点击可选中最接近的时间点与曲线，显示竖线、圆点和「时间 / 点位 = 数值」气泡",
+    "曲线绘制改为后台线程构建路径并按像素合并，阴极 112 条曲线不再卡死/空白"
   ]
 }
