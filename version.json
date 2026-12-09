@@ -1,16 +1,16 @@
 {
-  "version": "1.5.2",
-  "versionCode": 11,
+  "version": "1.5.3",
+  "versionCode": 12,
   "releaseDate": "2026-12-09",
-  "apkUrl": "https://gitee.com/zpj100/grafana-app/releases/download/v1.5.2/lvwckong-v1.5.2-release.apk",
-  "sha256": "fe4473f097a0d9da1d073f9a105fbddb97203196aae7a06d1604f1bf72135196",
-  "size": 3330010,
+  "apkUrl": "https://gitee.com/zpj100/grafana-app/releases/download/v1.5.3/lvwckong-v1.5.3-release.apk",
+  "sha256": "00fea5a2b387eb0f95d83eb31f71e2d9b063cba72fc9ab4eb5544727febdd4de",
+  "size": 3346394,
   "minSdk": 26,
   "forceUpdate": false,
   "changelog": [
-    "进入槽曲线页默认显示「总览」tab",
-    "总览柱状图：固定色标渐变（下绿 → 中蓝 → 上红，透明度 60%），数据超上限钳为满格，柱底共线且不再溢出",
-    "曲线页点击可选中最接近的时间点与曲线，显示竖线、圆点和「时间 / 点位 = 数值」气泡",
-    "曲线绘制改为后台线程构建路径并按像素合并，阴极 112 条曲线不再卡死/空白"
+    "总览柱状图渐变方向修正：柱顶红色、柱底绿色（此前上下颠倒）",
+    "总览各柱之间增加 1 像素空白间隔",
+    "横坐标点位标签改为按列宽自动缩放，不再被遮挡裁切",
+    "阴极电流快速数据页改为与光纤电流一致的布局：汇总表 + 测点明细 tab + 曲线展示按钮"
   ]
 }
