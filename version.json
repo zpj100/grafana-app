@@ -1,16 +1,14 @@
 {
-  "version": "1.5.3",
-  "versionCode": 12,
+  "version": "1.5.4",
+  "versionCode": 13,
   "releaseDate": "2026-12-09",
-  "apkUrl": "https://gitee.com/zpj100/grafana-app/releases/download/v1.5.3/lvwckong-v1.5.3-release.apk",
-  "sha256": "00fea5a2b387eb0f95d83eb31f71e2d9b063cba72fc9ab4eb5544727febdd4de",
+  "apkUrl": "https://gitee.com/zpj100/grafana-app/releases/download/v1.5.4/lvwckong-v1.5.4-release.apk",
+  "sha256": "4d358389279221305fcaf395aaeba64a156894fcb209d2911bb63a38085899fa",
   "size": 3346394,
   "minSdk": 26,
   "forceUpdate": false,
   "changelog": [
-    "总览柱状图渐变方向修正：柱顶红色、柱底绿色（此前上下颠倒）",
-    "总览各柱之间增加 1 像素空白间隔",
-    "横坐标点位标签改为按列宽自动缩放，不再被遮挡裁切",
-    "阴极电流快速数据页改为与光纤电流一致的布局：汇总表 + 测点明细 tab + 曲线展示按钮"
+    "总览柱状图改按业务数值段固定着色（浅蓝/浅绿/浅橙/红）：光纤阳极 <10/10-18/18-20/≥20，阴极与阴极电流 <2.5/2.5-4.5/4.5-5.5/≥5.5，钢棒温度 <250/250-310/310-350/≥350，钢棒压降 <2500/2500-3100/3100-3300/≥3300",
+    "柱高仍按行内相对值显示，颜色表达真实数值范围"
   ]
 }
