@@ -1,15 +1,14 @@
 {
-  "version": "1.5.5",
-  "versionCode": 14,
-  "releaseDate": "2026-12-09",
-  "apkUrl": "https://gitee.com/zpj100/grafana-app/releases/download/v1.5.5/lvwckong-v1.5.5-release.apk",
-  "sha256": "96c03d9084caacce8b8d13e54621f6ee3d7beef4ea8add485bef982e7d5b4df3",
+  "version": "1.5.6",
+  "versionCode": 15,
+  "releaseDate": "2026-12-16",
+  "apkUrl": "https://gitee.com/zpj100/grafana-app/releases/download/v1.5.6/lvwckong-v1.5.6-release.apk",
+  "sha256": "5dc3d228c98fb9725c32f1913cc2fc2d47bfe73a5ac67a4b49ce66db82857a44",
   "size": 3346394,
   "minSdk": 26,
   "forceUpdate": false,
   "changelog": [
-    "修复光纤电流「阴极 112」曲线页不显示曲线：曲线路径改为同步构建，消除异步状态时序问题",
-    "阴极 na/nb 两表合并时按时间戳去重，同一时刻的 A/B 面数据落在同一列，曲线横向分布恢复正常",
-    "整个时间窗内只有一个数据点的序列以圆点标出，不再不可见"
+    "桌面图标楷体「铝五槽控」字体放大 1.2 倍",
+    "阴极电流曲线页新增「原始数据总览」tab（在历史数据后），样式与总览一致，读原始表 wq_ly5_3c_cathode_current3322"
   ]
 }
